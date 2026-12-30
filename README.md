@@ -100,6 +100,10 @@ tests/
 
 Dataset generation, reference solvers, scoring pipeline, and tests are complete. No model evaluation results are checked in yet — run `petrocalc.runner` and `petrocalc.report` against your preferred local or API model to generate metrics.
 
+## References
+
+- Abdullahi, S., Umama, Danyaro, K. U., Chiroma, H., Zakari, A., Abdullahi, M., Muhammad, S. H., & Zawawi, N. A. W. A. (2025). *Large Language Models Applications in Oil and Gas: Case Studies and Insights*. IEEE International Conference on Artificial Intelligence for Sustainable Innovation (AI-SI), pp. 1–6. DOI: [10.1109/AISI66213.2025.11341041](https://doi.org/10.1109/AISI66213.2025.11341041)
+
 ## License
 
 [MIT](LICENSE) — Copyright (c) 2026 Aman Sharma.
