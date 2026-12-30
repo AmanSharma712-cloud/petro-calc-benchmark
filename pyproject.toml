@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "petrocalc"
+version = "0.1.0"
+description = "Parameterized petroleum engineering calculation benchmark for evaluating LLMs"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Aman Sharma", email = "amanhere712@gmail.com" }]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+plots = ["matplotlib>=3.8"]
+
+[project.scripts]
+petrocalc-generate = "petrocalc.generator:main"
+petrocalc-run = "petrocalc.runner:main"
+petrocalc-report = "petrocalc.report:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
